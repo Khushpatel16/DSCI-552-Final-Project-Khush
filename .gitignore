@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Keras / TensorFlow artefacts produced by training
+notebook/checkpoints/
+notebook/best_*.keras
+notebook/best_*.h5
+notebook/best_*.weights.h5
+notebook/histories/
+notebook/logs/
+notebook/*.png
